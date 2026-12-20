@@ -1,0 +1,92 @@
+# -----------------------------
+# Python / Backend
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+.python-version
+
+# Packaging & testing
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# -----------------------------
+# Frontend (web)
+# -----------------------------
+web/node_modules/
+web/dist/
+web/dist-ssr/
+web/*.local
+web/.eslintcache
+
+# Global Node modules (fallback)
+node_modules/
+
+# -----------------------------
+# Data & Models
+# -----------------------------
+# Ignore data files directly
+data/*.csv
+data/*.zip
+data/*.json
+data/*.parquet
+data/raw/
+data/interim/
+data/processed/
+
+# Ignore serialized models
+models/*.pkl
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.onnx
+
+# -----------------------------
+# Logs & Outputs
+# -----------------------------
+logs/
+*.log
+reports/
+outputs/
+checkpoints/
+runs/
+
+# -----------------------------
+# Config & Secrets
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# IDE & OS
+# -----------------------------
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+paper/
+
+# Python init files
+__init__.py
+!app/__init__.py
